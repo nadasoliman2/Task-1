@@ -1,0 +1,22 @@
+{
+  "name": "project-structure",
+  "version": "1.0.0",
+  "description": "",
+  "main": "./src/main.js",
+  "scripts": {
+    "start:dev": "cross-env NODE_ENV=development node --watch-path=. ./src/main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "cross-env": "^10.1.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongoose": "^9.7.0",
+    "mysql2": "^3.16.1",
+    "sequelize": "^6.37.7",
+    "zod": "^4.4.3"
+  }
+}
